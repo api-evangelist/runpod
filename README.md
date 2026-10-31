@@ -1,4 +1,4 @@
-# RunPod (runpod)
+# RunPod
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,126 +66,153 @@
 
 RunPod is a managed GPU cloud and serverless inference platform offering on-demand and persistent GPU Pods, autoscaling Serverless endpoints, network volumes, container templates, and a REST + GraphQL control plane for provisioning H100, H200, B200, A100, L40S, and consumer RTX GPUs. RunPod targets AI/ML developers who need flexible, per-second-billed GPU compute for training, fine-tuning, and inference workloads.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/runpod/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/runpod/refs/heads/main/apis.yml)
+**Areas:** Artificial Intelligence · Cloud · Compute · GPU · Inference · Machine Learning · Serverless
 
-## Scope
+## RunPod on APIs.io
 
-- **Type:** Index
-- **Position:** Producer
-- **Access:** 3rd-Party
+Everything profiled for RunPod is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/runpod/](https://apis.io/providers/runpod/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (10)
 
-- AI
-- Cloud
-- Compute
-- GPU
-- Inference
-- Machine Learning
-- Serverless
+- [RunPod GraphQL API](https://apis.io/apis/runpod/graphql-api/) — The RunPod GraphQL API provides programmatic access to Pods, templates, and Serverless endpoints via GraphQL queries and mutations. It is the original…
+- [RunPod Serverless](https://apis.io/apis/runpod/serverless/) — RunPod Serverless provides pay-as-you-go inference endpoints with autoscaling workers, queue-based and load-balanced endpoint types, FlashBoot cold-start…
+- [RunPod Billing API](https://apis.io/apis/runpod/runpod-billing-api/) — The Billing API from RunPod — 3 operation(s) for billing.
+- [RunPod Containerregistryauth API](https://apis.io/apis/runpod/runpod-containerregistryauth-api/) — The Containerregistryauth API from RunPod — 2 operation(s) for containerregistryauth.
+- [RunPod Docs API](https://apis.io/apis/runpod/runpod-docs-api/) — The Docs API from RunPod — 1 operation(s) for docs.
+- [RunPod Endpoints API](https://apis.io/apis/runpod/runpod-endpoints-api/) — The Endpoints API from RunPod — 3 operation(s) for endpoints.
+- [RunPod Openapi.json API](https://apis.io/apis/runpod/runpod-openapi-json-api/) — The Openapi.json API from RunPod — 1 operation(s) for openapi.json.
+- [RunPod Pods API](https://apis.io/apis/runpod/runpod-pods-api/) — The Pods API from RunPod — 7 operation(s) for pods.
+- [RunPod Templates API](https://apis.io/apis/runpod/runpod-templates-api/) — The Templates API from RunPod — 3 operation(s) for templates.
+- [RunPod Network Volumes API](https://apis.io/apis/runpod/runpod-network-volumes-api/) — The Network Volumes API from RunPod — 3 operation(s) for network volumes.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-23
-- **Modified:** 2026-05-23
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### GraphQL (1)
 
-### RunPod REST API
+GraphQL schemas.
 
-The RunPod REST API programmatically manages Pods, Serverless endpoints, network volumes, templates, container registry auth, and billing. The API is the primary control plane for provisioning and operating GPU compute on RunPod.
+- [RunPod GraphQL API](https://apis.io/graphqls/runpod/runpod-graphql/)
 
-- **Human URL:** [https://docs.runpod.io/api-reference/overview](https://docs.runpod.io/api-reference/overview)
-- **Base URL:** `https://rest.runpod.io/v1`
+#### MCP servers (1)
 
-#### Tags
+Model Context Protocol servers that expose the API to agents.
 
-- Billing
-- Compute
-- GPU
-- Pods
-- REST
-- Serverless
-- Storage
-- Templates
+- [runpod](https://apis.io/servers/runpod/runpod/)
 
-#### Properties
+#### Agentic access (1)
 
-- [Documentation](https://docs.runpod.io/api-reference/overview)
-- [OpenAPI](https://rest.runpod.io/v1/openapi.json) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/runpod.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/runpod.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+Which operations an agent can call, which act, and which need a human in the loop.
 
-### RunPod GraphQL API
+- [Runpod Agentic Access](https://apis.io/agentic-access/runpod/runpod-agentic-access/)
 
-The RunPod GraphQL API provides programmatic access to Pods, templates, and Serverless endpoints via GraphQL queries and mutations. It is the original control-plane interface and is still supported alongside the REST API.
+#### Collections (9)
 
-- **Human URL:** [https://docs.runpod.io/sdks/graphql/configurations](https://docs.runpod.io/sdks/graphql/configurations)
-- **Base URL:** `https://api.runpod.io/graphql`
+Postman and Open Collection request collections.
 
-#### Tags
+- [Runpod REST API](https://apis.io/collections/runpod/open-runpod/)
+- [Runpod REST Billing API](https://apis.io/collections/runpod/open-runpod-billing-api/)
+- [Runpod REST Billing Containerregistryauth API](https://apis.io/collections/runpod/open-runpod-containerregistryauth-api/)
+- [Runpod REST Billing Docs API](https://apis.io/collections/runpod/open-runpod-docs-api/)
+- [Runpod REST Billing Endpoints API](https://apis.io/collections/runpod/open-runpod-endpoints-api/)
+- [Runpod REST Billing Networkvolumes API](https://apis.io/collections/runpod/open-runpod-networkvolumes-api/)
+- [Runpod REST Billing Openapi.json API](https://apis.io/collections/runpod/open-runpod-openapi-json-api/)
+- [Runpod REST Billing Pods API](https://apis.io/collections/runpod/open-runpod-pods-api/)
+- [Runpod REST Billing Templates API](https://apis.io/collections/runpod/open-runpod-templates-api/)
 
-- Compute
-- GPU
-- GraphQL
-- Pods
-- Serverless
-- Templates
+#### Security (3)
 
-#### Properties
+Authentication, trust centre, and vulnerability disclosure.
 
-- [Documentation](https://docs.runpod.io/sdks/graphql/configurations)
-- [Postman Collection](collections/runpod.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/runpod.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [Runpod Authentication](https://apis.io/security/runpod/runpod-authentication/)
+- [Runpod Domain Security](https://apis.io/security/runpod/runpod-domain-security/)
+- [Runpod Trust Center](https://apis.io/security/runpod/runpod-trust-center/)
 
-### RunPod Serverless
+#### Plans and pricing (1)
 
-RunPod Serverless provides pay-as-you-go inference endpoints with autoscaling workers, queue-based and load-balanced endpoint types, FlashBoot cold-start optimization, and per-second billing. Each endpoint exposes a URL that accepts request payloads for AI model inference and compute-intensive workloads.
+Published plans, tiers and prices.
 
-- **Human URL:** [https://docs.runpod.io/serverless/overview](https://docs.runpod.io/serverless/overview)
-- **Base URL:** `https://api.runpod.ai/v2`
+- [Runpod Plans Pricing](https://apis.io/plans/runpod/runpod-plans-pricing/)
 
-#### Tags
+#### Rate limits (1)
 
-- AI
-- Autoscaling
-- GPU
-- Inference
-- Serverless
-- Workers
+Published request limits.
 
-#### Properties
+- [Runpod Rate Limits](https://apis.io/rate-limits/runpod/runpod-rate-limits/)
 
-- [Documentation](https://docs.runpod.io/serverless/overview)
-- [Postman Collection](collections/runpod.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/runpod.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### FinOps (1)
 
-## Common Properties
+What the API costs to run, by operation.
+
+- [Runpod Finops](https://apis.io/finops/runpod/runpod-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://runpod.io)
-- [Developer](https://docs.runpod.io)
 - [Documentation](https://docs.runpod.io)
-- [Portal](https://console.runpod.io)
-- [Sign Up](https://www.runpod.io/console/signup)
-- [Login](https://www.runpod.io/console/signin)
 - [Pricing](https://www.runpod.io/pricing)
-- [Blog](https://blog.runpod.io)
-- [Status Page](https://uptime.runpod.io)
-- [Terms of Service](https://www.runpod.io/legal/terms-of-service)
-- [Privacy Policy](https://www.runpod.io/legal/privacy-policy)
-- [GitHub Organization](https://github.com/runpod)
 - [Support](https://www.runpod.io/contact)
 - [Changelog](https://docs.runpod.io/changelog)
-- [SDK](https://github.com/runpod/runpod-python)
-- [C L I](https://github.com/runpod/runpodctl)
-- [Terraform](https://github.com/runpod/pulumi-runpod)
-- [Features](undefined)
-- [Integrations](undefined)
-- [G P Us](undefined)
-- [L L Ms Txt](https://docs.runpod.io/llms.txt)
+- [Blog](https://blog.runpod.io)
+- [Terms of service](https://www.runpod.io/legal/terms-of-service)
+- [Privacy policy](https://www.runpod.io/legal/privacy-policy)
+- [GitHub](https://github.com/runpod)
+- [Status](https://uptime.runpod.io)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 49.2** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 48.7 |
+| Contract governance | 0.0 |
+| Operational transparency | 23.7 |
+| Developer ergonomics | 52.4 |
+| Access clarity | 77.6 |
+
+**Agent readiness 31.6** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/runpod/](https://apis.io/providers/runpod/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for RunPod: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/runpod/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
