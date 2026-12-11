@@ -72,7 +72,7 @@ RunPod is a managed GPU cloud and serverless inference platform offering on-dema
 
 Everything profiled for RunPod is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/runpod/](https://apis.io/providers/runpod/)** — or go straight to one of the APIs or properties below.
 
-### APIs (10)
+### APIs (11)
 
 - [RunPod GraphQL API](https://apis.io/apis/runpod/graphql-api/) — The RunPod GraphQL API provides programmatic access to Pods, templates, and Serverless endpoints via GraphQL queries and mutations. It is the original…
 - [RunPod Serverless](https://apis.io/apis/runpod/serverless/) — RunPod Serverless provides pay-as-you-go inference endpoints with autoscaling workers, queue-based and load-balanced endpoint types, FlashBoot cold-start…
@@ -83,7 +83,8 @@ Everything profiled for RunPod is published on APIs.io rather than in this repos
 - [RunPod Openapi.json API](https://apis.io/apis/runpod/runpod-openapi-json-api/) — The Openapi.json API from RunPod — 1 operation(s) for openapi.json.
 - [RunPod Pods API](https://apis.io/apis/runpod/runpod-pods-api/) — The Pods API from RunPod — 7 operation(s) for pods.
 - [RunPod Templates API](https://apis.io/apis/runpod/runpod-templates-api/) — The Templates API from RunPod — 3 operation(s) for templates.
-- [RunPod Network Volumes API](https://apis.io/apis/runpod/runpod-network-volumes-api/) — The Network Volumes API from RunPod — 3 operation(s) for network volumes.
+- [RunPod Batch API](https://apis.io/apis/runpod/runpod-batch-api/) — Asynchronous batch jobs on queue-based Serverless endpoints. A batch is a named container holding up to 5,000 pending requests for one endpoint (a storage…
+- [RunPod Network Volumes API](https://apis.io/apis/runpod/runpod-network-volumes-api/) — The Network Volumes API from RunPod, for network volumes.
 
 ### Published properties
 
@@ -105,7 +106,7 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Runpod Agentic Access](https://apis.io/agentic-access/runpod/runpod-agentic-access/)
+- [RunPod Agentic Access](https://apis.io/agentic-access/runpod/runpod-agentic-access/)
 
 #### Collections (9)
 
@@ -121,31 +122,52 @@ Postman and Open Collection request collections.
 - [Runpod REST Billing Pods API](https://apis.io/collections/runpod/open-runpod-pods-api/)
 - [Runpod REST Billing Templates API](https://apis.io/collections/runpod/open-runpod-templates-api/)
 
-#### Security (3)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [RunPod Billing Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-billing-api-phrasing-overlay/)
+- [RunPod Containerregistryauth Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-containerregistryauth-api-phrasing-overlay/)
+- [RunPod Docs Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-docs-api-phrasing-overlay/)
+- [RunPod Endpoints Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-endpoints-api-phrasing-overlay/)
+- [RunPod Network Volumes Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-network-volumes-api-phrasing-overlay/)
+- [RunPod Openapi Json Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-openapi-json-api-phrasing-overlay/)
+- [RunPod Pods Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-pods-api-phrasing-overlay/)
+- [RunPod Templates Api Phrasing Overlay](https://apis.io/overlays/runpod/runpod-templates-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [RunPod API Rules](https://apis.io/rules/runpod/runpod-rules/)
+
+#### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Runpod Authentication](https://apis.io/security/runpod/runpod-authentication/)
-- [Runpod Domain Security](https://apis.io/security/runpod/runpod-domain-security/)
-- [Runpod Trust Center](https://apis.io/security/runpod/runpod-trust-center/)
+- [RunPod Authentication](https://apis.io/security/runpod/runpod-authentication/)
+- [RunPod Domain Security](https://apis.io/security/runpod/runpod-domain-security/)
+- [RunPod Trust Center](https://apis.io/security/runpod/runpod-trust-center/)
+- [RunPod Vulnerability Disclosure](https://apis.io/security/runpod/runpod-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Runpod Plans Pricing](https://apis.io/plans/runpod/runpod-plans-pricing/)
+- [RunPod Plans Pricing](https://apis.io/plans/runpod/runpod-plans-pricing/)
+- [RunPod Price Estimates](https://apis.io/plans/runpod/runpod-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Runpod Rate Limits](https://apis.io/rate-limits/runpod/runpod-rate-limits/)
+- [RunPod Rate Limits](https://apis.io/rate-limits/runpod/runpod-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Runpod Finops](https://apis.io/finops/runpod/runpod-finops/)
+- [RunPod Finops](https://apis.io/finops/runpod/runpod-finops/)
 
 ## Where to find this API
 
@@ -153,10 +175,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://runpod.io)
 - [Documentation](https://docs.runpod.io)
+- [Getting started](https://docs.runpod.io/agent-setup)
 - [Pricing](https://www.runpod.io/pricing)
 - [Support](https://www.runpod.io/contact)
 - [Changelog](https://docs.runpod.io/changelog)
 - [Blog](https://blog.runpod.io)
+- [Security](https://trust.runpod.io)
+- [Compliance](https://trust.runpod.io/)
 - [Terms of service](https://www.runpod.io/legal/terms-of-service)
 - [Privacy policy](https://www.runpod.io/legal/privacy-policy)
 - [GitHub](https://github.com/runpod)
@@ -164,18 +189,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 49.2** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 56.0** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 48.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 23.7 |
+| Contract quality | 60.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 28.6 |
 | Developer ergonomics | 52.4 |
-| Access clarity | 77.6 |
+| Access clarity | 89.4 |
 
-**Agent readiness 31.6** — agent-ready
+**Agent readiness 32.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -191,7 +216,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -200,8 +225,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 22.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 17.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/runpod/](https://apis.io/providers/runpod/).
 
