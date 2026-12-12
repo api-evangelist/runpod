@@ -72,7 +72,7 @@ RunPod is a managed GPU cloud and serverless inference platform offering on-dema
 
 Everything profiled for RunPod is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/runpod/](https://apis.io/providers/runpod/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (10)
 
 - [RunPod GraphQL API](https://apis.io/apis/runpod/graphql-api/) — The RunPod GraphQL API provides programmatic access to Pods, templates, and Serverless endpoints via GraphQL queries and mutations. It is the original…
 - [RunPod Serverless](https://apis.io/apis/runpod/serverless/) — RunPod Serverless provides pay-as-you-go inference endpoints with autoscaling workers, queue-based and load-balanced endpoint types, FlashBoot cold-start…
@@ -83,7 +83,6 @@ Everything profiled for RunPod is published on APIs.io rather than in this repos
 - [RunPod Openapi.json API](https://apis.io/apis/runpod/runpod-openapi-json-api/) — The Openapi.json API from RunPod — 1 operation(s) for openapi.json.
 - [RunPod Pods API](https://apis.io/apis/runpod/runpod-pods-api/) — The Pods API from RunPod — 7 operation(s) for pods.
 - [RunPod Templates API](https://apis.io/apis/runpod/runpod-templates-api/) — The Templates API from RunPod — 3 operation(s) for templates.
-- [RunPod Batch API](https://apis.io/apis/runpod/runpod-batch-api/) — Asynchronous batch jobs on queue-based Serverless endpoints. A batch is a named container holding up to 5,000 pending requests for one endpoint (a storage…
 - [RunPod Network Volumes API](https://apis.io/apis/runpod/runpod-network-volumes-api/) — The Network Volumes API from RunPod, for network volumes.
 
 ### Published properties
